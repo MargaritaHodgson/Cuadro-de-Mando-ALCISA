@@ -1,0 +1,289 @@
+ body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333;
+  }
+
+  header {
+    background-color: #004aad;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: #0056b3; /* azul similar al de tu imagen */
+  padding: 10px 0;
+  display: flex;
+  justify-content: center; /* centra el contenido horizontalmente */
+  align-items: center; 
+  }
+.container {
+    display: none;
+    padding: 30px;
+    max-width: 700px;
+    margin: auto;
+    position: relative; /* o absolute si quieres más control */
+    top: 30px; /* distancia desde su posición original */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+   .container.active {
+    display: block;
+  }
+
+.header-contenido {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* espacio entre logo y texto */
+  color: white;
+}
+
+.logo {
+  width: 60px; /* ajusta según tamaño deseado */
+  height: auto;
+}
+
+h1 {
+  font-size: 1.8em;
+  color: white;
+  font-weight: 700;
+}
+
+
+  h2 {
+
+    color: #004aad;
+    border-bottom: 2px solid #004aad;
+    padding-bottom: 8px;
+  }
+ .div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* ajusta cantidad según ancho */
+  justify-content: center; /* centra horizontalmente */
+  align-content: center;   /* centra verticalmente */
+  min-height: 100vh;
+  gap: 20px;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* From Uiverse.io by Prince4fff */ 
+.card p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #1a1414;
+}
+
+.card p.small {
+  font-size: auto;
+}
+
+.go-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+  top: 0;
+  right: 0;
+  background-color: #1f10ac;
+  border-radius: 0 4px 0 32px;
+}
+
+.go-arrow {
+  margin-top: -4px;
+  margin-right: -4px;
+  color: white;
+  font-family: courier, sans;
+}
+
+.card1 {
+  display: block;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 10px 20px;
+  margin: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.card1:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #1f10ac;
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(1);
+  transform-origin: 50% 50%;
+  transition: transform 0.25s ease-out;
+}
+
+.card1:hover:before {
+  transform: scale(21);
+}
+
+.card1:hover p {
+  transition: all 0.3s ease-out;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.card1:hover h3 {
+  transition: all 0.3s ease-out;
+  color: #fff;
+}
+
+.card2 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  z-index: 0;
+  overflow: hidden;
+  border: 1px solid #f2f8f9;
+}
+
+.card2:hover {
+  transition: all 0.2s ease-out;
+  top: -4px;
+  border: 1px solid #ccc;
+  background-color: white;
+}
+
+.card2:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -16px;
+  right: -16px;
+  background: #cbcdd1;
+  height: 32px;
+  width: 32px;
+  border-radius: 32px;
+  transform: scale(2);
+  transform-origin: 50% 50%;
+  transition: transform 0.15s ease-out;
+}
+
+.card2:hover:before {
+  transform: scale(2.15);
+}
+
+.card3 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #f2f8f9;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  overflow: hidden;
+  border: 1px solid #f2f8f9;
+}
+
+.card3 .go-corner {
+  opacity: 0.7;
+}
+
+.card3:hover {
+  border: 1px solid #1120c4;
+  box-shadow: 0px 0px 999px 999px rgba(237, 235, 235, 0.5);
+  z-index: 500;
+}
+
+.card3:hover p {
+  color: #eeeff3;
+}
+
+.card3:hover .go-corner {
+  transition: opactiy 0.3s linear;
+  opacity: 1;
+}
+
+.card4 {
+  display: block;
+  top: 0px;
+  position: relative;
+  max-width: 262px;
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 32px 24px;
+  margin: 12px;
+  text-decoration: none;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.card4 .go-corner {
+  background-color: #ffffff;
+  height: 100%;
+  width: 16px;
+  padding-right: 9px;
+  border-radius: 0;
+  transform: skew(6deg);
+  margin-right: -36px;
+  align-items: start;
+}
+
+.card4 .go-arrow {
+  transform: skew(-6deg);
+  margin-left: -2px;
+  margin-top: 9px;
+  opacity: 0;
+}
+
+.card4 h3 {
+  margin-top: 8px;
+}
+
+.card4:hover .go-corner {
+  margin-right: -12px;
+}
+
+.card4:hover .go-arrow {
+  opacity: 1;
+}
+.button {
+  background-color: transparent; /* Sin fondo */
+  color: #0056d2;               /* Color de la flecha */
+  border: none;                 /* Sin borde */
+  font-size: 22px;              /* Tamaño de la flecha */
+  cursor: pointer;              /* Cursor de pointer */
+  padding: 0;                   /* Sin padding extra */
+  line-height: 1;               /* Para alinearse con el texto */
+  display: flex;                /* Flex para centrar verticalmente */
+  align-items: center;
+  transition: transform 0.2s, color 0.2s; /* Animación suave */
+}
+
+.button:hover {
+  color: #003a9b;              /* Cambia de color al pasar el mouse */
+  transform: scale(1.2);       /* Efecto de agrandamiento */
+}
+
+.button:active {
+  transform: scale(0.95);      /* Efecto al presionar */
+}
